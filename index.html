@@ -102,17 +102,35 @@
             <a href="#actividades-lista">Ver todas →</a>
           </div>
           <div class="actividades-grid" id="actividades-lista">
-            <article class="actividad tarjeta-actividad">
+            <article
+              class="actividad tarjeta-actividad"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Actividades recreativas"
+              data-texto="Aquí puedes colocar la información sobre las actividades recreativas."
+            >
               <div class="actividad-foto foto-uno">♡</div>
               <h3>Actividades recreativas</h3>
               <p>Momentos de movimiento, alegría y convivencia.</p>
             </article>
-            <article class="actividad tarjeta-actividad">
+            <article
+              class="actividad tarjeta-actividad"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Talleres artísticos"
+              data-texto="Aquí puedes colocar la información sobre los talleres artísticos."
+            >
               <div class="actividad-foto foto-dos">✿</div>
               <h3>Talleres artísticos</h3>
               <p>Espacios para crear, aprender y compartir.</p>
             </article>
-            <article class="actividad tarjeta-actividad">
+            <article
+              class="actividad tarjeta-actividad"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Jornadas de acompañamiento"
+              data-texto="Aquí puedes colocar la información sobre las jornadas de acompañamiento."
+            >
               <div class="actividad-foto foto-tres">☼</div>
               <h3>Jornadas de acompañamiento</h3>
               <p>Visitas y actividades para brindar compañía.</p>
@@ -132,15 +150,27 @@
             Elige una opción y conecta con nosotros por WhatsApp:
           </p>
           <div class="ayuda-grid">
-            <a class="ayuda-opcion donar" data-whatsapp="donar" href="#">
+            <a
+              class="ayuda-opcion donar"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Donar víveres"
+              data-texto="Aquí puedes colocar la información para donar víveres."
+              href="#panelCertificados"
+              role="button"
+            >
               <span class="ayuda-icono">▣</span>
               <strong>Donar víveres</strong>
               <small>¡Tu ayuda alimenta su bienestar!</small>
             </a>
             <a
               class="ayuda-opcion voluntario"
-              data-whatsapp="voluntario"
-              href="#"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Ser voluntario"
+              data-texto="Aquí puedes colocar la información para ser voluntario."
+              href="#panelCertificados"
+              role="button"
             >
               <span class="ayuda-icono">♧</span>
               <strong>Ser voluntario</strong>
@@ -148,8 +178,12 @@
             </a>
             <a
               class="ayuda-opcion comunitario"
-              data-whatsapp="comunitario"
-              href="#"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#panelCertificados"
+              data-titulo="Servicio comunitario"
+              data-texto="Aquí puedes colocar la información sobre el servicio comunitario."
+              href="#panelCertificados"
+              role="button"
             >
               <span class="ayuda-icono">♡</span>
               <strong>Servicio comunitario</strong>
@@ -194,7 +228,7 @@
               ></button>
             </div>
             <div class="offcanvas-body">
-              <p>
+              <p id="panelCertificadosTexto">
                 Aquí puedes colocar los requisitos, horarios o un formulario de
                 contacto para los estudiantes de medicina.
               </p>
@@ -262,7 +296,7 @@
       </form>
     </section>
 
-    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>

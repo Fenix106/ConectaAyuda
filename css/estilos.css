@@ -88,3 +88,4 @@ a { text-decoration: none; color: inherit; }
   .nosotros { grid-template-columns: 1fr; gap: 15px; margin: 5px 4% 25px; padding: 27px 7%; }
 }
 @media (max-width: 390px) { .actividades-grid { gap: 6px; }.actividad-foto { height: 75px; }.ayuda-grid { gap: 6px; }.ayuda-opcion { min-height: 150px; }.ayuda-opcion strong { font-size: 11px; } }
+.tarjeta-actividad { cursor: pointer; }
