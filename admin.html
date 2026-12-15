@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Panel de la encargada | Reposo Mis Tatas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <a class="marca" href="index.html" aria-label="Volver al sitio">
+        <img
+          src="img/logo.png"
+          alt="Logotipo de la Casa de Reposo Mis Tatas"
+          class="logo"
+        />
+        <strong>Reposo Mis Tatas</strong>
+      </a>
+      <nav class="navegacion navegacion-admin">
+        <a href="index.html#calendario">Ver el sitio</a>
+        <button class="boton boton-borde boton-chico" id="cerrarSesion" hidden>
+          Cerrar sesión
+        </button>
+      </nav>
+    </header>
+
+    <main class="admin">
+      <section class="admin-caja" id="vistaLogin" hidden>
+        <h1>Panel de la encargada</h1>
+        <p>Inicia sesión para administrar el calendario de actividades.</p>
+        <form id="formLogin" class="formulario">
+          <label for="usuario">Usuario</label>
+          <input id="usuario" type="text" autocomplete="username" required />
+          <label for="clave">Contraseña</label>
+          <input id="clave" type="password" autocomplete="current-password" required />
+          <button class="boton boton-azul" type="submit">Ingresar</button>
+        </form>
+        <p class="mensaje-form" id="mensajeLogin" role="alert"></p>
+      </section>
+
+      <div id="vistaPanel" hidden>
+        <section class="admin-caja admin-ancha">
+          <h1>Nueva actividad</h1>
+          <p>
+            Las actividades que agregues se publican en el calendario. No se
+            permiten dos en el mismo día y horario.
+          </p>
+          <form id="formActividad" class="formulario formulario-grid">
+            <div>
+              <label for="fecha">Fecha</label>
+              <input id="fecha" type="date" required />
+            </div>
+            <div>
+              <label for="hora">Hora</label>
+              <input id="hora" type="time" required />
+            </div>
+            <div class="ocupa-todo">
+              <label for="titulo">Título</label>
+              <input id="titulo" type="text" maxlength="80" required />
+            </div>
+            <div class="ocupa-todo">
+              <label for="descripcion">Descripción (opcional)</label>
+              <input id="descripcion" type="text" maxlength="200" />
+            </div>
+            <div class="ocupa-todo">
+              <button class="boton boton-azul" type="submit">
+                Agregar al calendario
+              </button>
+            </div>
+          </form>
+          <p class="mensaje-form" id="mensajeActividad" role="alert"></p>
+        </section>
+
+        <section class="admin-caja admin-ancha">
+          <h2>Próximas actividades</h2>
+          <ul class="lista-actividades" id="listaActividades"></ul>
+        </section>
+      </div>
+    </main>
+
+    <script src="js/admin.js"></script>
+  </body>
+</html>
