@@ -5,33 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Conecta Ayuda: una red de apoyo para la Casa de Reposo Mis Tatas."
+      content="Conecta Ayuda: voluntariado, donaciones y actividades para la Casa de Reposo Mis Tatas de Chincha Alta."
     />
-    <title>Conecta Ayuda | Casa de Reposo Mis Tatas</title>
-    <link
-      rel="stylesheet"
-      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
-    />
-    <link rel="stylesheet" href="css/estilos.css" />
+    <title>Reposo Mis Tatas | Conecta Ayuda</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="css/estilos.css" />
   </head>
   <body>
     <header class="encabezado">
-      <a class="marca" href="#inicio" aria-label="Conecta Ayuda, inicio">
+      <a class="marca" href="index.html" aria-label="Reposo Mis Tatas, inicio">
         <img
           src="img/logo.png"
           alt="Logotipo de la Casa de Reposo Mis Tatas"
           class="logo"
         />
-        <span class="marca-texto"
-          ><strong>Conecta Ayuda</strong
-          ><small>Juntos por un mejor mañana</small></span
-        >
+        <strong>Reposo Mis Tatas</strong>
       </a>
 
       <button
@@ -43,224 +36,77 @@
         ☰
       </button>
       <nav class="navegacion" id="navegacion">
-        <a href="#inicio">Inicio</a>
-        <a href="#actividades">Actividades</a>
-        <a href="#ayudar">¿Cómo ayudar?</a>
-        <a href="#certificados">Certificados</a>
-        <a href="#nosotros">Nosotros</a>
-        <a class="nav-contacto" href="#contacto">Contáctanos</a>
+        <a class="activo" href="index.html#inicio">Inicio</a>
+        <a href="#" data-whatsapp="voluntario">Inscríbete</a>
+        <a href="#calendario">Calendario</a>
+        <a href="certificaciones.html">Certificaciones</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="inicio">
-        <div class="hero-contenido">
-          <span class="etiqueta">Casa de Reposo Mis Tatas</span>
-          <h1>Conecta Ayuda</h1>
-          <h2>Una red de apoyo para nuestros adultos mayores</h2>
+        <div class="hero-texto">
+          <h1>Acompaña a nuestros abuelitos</h1>
           <p>
-            Tu solidaridad puede convertirse en compañía, bienestar y una mejor
-            calidad de vida para quienes más lo necesitan.
+            Inscríbete como voluntario en la Casa de Reposo "Mis Tatas" de
+            Chincha Alta y comparte una tarde con ellos, cualquier mes del año.
           </p>
-          <a class="boton boton-blanco" href="#ayudar"
-            >Sé parte del cambio <span>♡</span></a
-          >
-        </div>
-
-        <aside class="contacto-rapido" id="contacto">
-          <div class="contacto-bloque">
-            <div class="contacto-icono whatsapp-icono">◉</div>
-            <div>
-              <h3>Conecta con nosotros</h3>
-              <p>Escríbenos por WhatsApp y recibe más información.</p>
-            </div>
-            <a
-              class="boton boton-verde boton-ancho"
-              data-whatsapp="general"
-              href="#"
-              >WhatsApp del asilo ↗</a
+          <div class="hero-botones">
+            <a class="boton boton-azul" href="#" data-whatsapp="voluntario"
+              >Quiero ser voluntario</a
+            >
+            <a class="boton boton-borde" href="#" data-whatsapp="donar"
+              >Quiero donar</a
             >
           </div>
-          <div class="separador"></div>
-          <div class="contacto-bloque chatbot-resumen">
-            <div class="contacto-icono bot-icono">✦</div>
-            <div>
-              <h3>ChatBot de Ayuda</h3>
-              <p>Pregunta y recibe orientación al instante.</p>
-            </div>
-            <button class="boton boton-azul boton-ancho" id="abrirChat">
-              Iniciar chat ↗
-            </button>
-          </div>
-        </aside>
+        </div>
+        <img
+          class="hero-foto"
+          src="img/hero.jpg"
+          alt="Abuelitos de la Casa de Reposo Mis Tatas junto al personal, en el jardín"
+        />
       </section>
 
-      <section class="paneles">
-        <section class="panel actividades-panel" id="actividades">
-          <div class="titulo-panel">
-            <h2>▦ Nuestras Actividades</h2>
-            <a href="#actividades-lista">Ver todas →</a>
-          </div>
-          <div class="actividades-grid" id="actividades-lista">
-            <article
-              class="actividad tarjeta-actividad"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Actividades recreativas"
-              data-texto="Aquí puedes colocar la información sobre las actividades recreativas."
-            >
-              <div class="actividad-foto foto-uno">♡</div>
-              <h3>Actividades recreativas</h3>
-              <p>Momentos de movimiento, alegría y convivencia.</p>
-            </article>
-            <article
-              class="actividad tarjeta-actividad"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Talleres artísticos"
-              data-texto="Aquí puedes colocar la información sobre los talleres artísticos."
-            >
-              <div class="actividad-foto foto-dos">✿</div>
-              <h3>Talleres artísticos</h3>
-              <p>Espacios para crear, aprender y compartir.</p>
-            </article>
-            <article
-              class="actividad tarjeta-actividad"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Jornadas de acompañamiento"
-              data-texto="Aquí puedes colocar la información sobre las jornadas de acompañamiento."
-            >
-              <div class="actividad-foto foto-tres">☼</div>
-              <h3>Jornadas de acompañamiento</h3>
-              <p>Visitas y actividades para brindar compañía.</p>
-            </article>
-          </div>
-          <p class="nota-imagenes">
-            Las actividades y fotografías se pueden actualizar con información
-            real del asilo.
-          </p>
-        </section>
-
-        <section class="panel ayuda-panel" id="ayudar">
-          <div class="titulo-panel centrado">
-            <h2>♡ ¿Cómo puedes ayudar?</h2>
-          </div>
-          <p class="subtitulo">
-            Elige una opción y conecta con nosotros por WhatsApp:
-          </p>
-          <div class="ayuda-grid">
-            <a
-              class="ayuda-opcion donar"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Donar víveres"
-              data-texto="Aquí puedes colocar la información para donar víveres."
-              href="#panelCertificados"
-              role="button"
-            >
-              <span class="ayuda-icono">▣</span>
-              <strong>Donar víveres</strong>
-              <small>¡Tu ayuda alimenta su bienestar!</small>
-            </a>
-            <a
-              class="ayuda-opcion voluntario"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Ser voluntario"
-              data-texto="Aquí puedes colocar la información para ser voluntario."
-              href="#panelCertificados"
-              role="button"
-            >
-              <span class="ayuda-icono">♧</span>
-              <strong>Ser voluntario</strong>
-              <small>Comparte tu tiempo y talento.</small>
-            </a>
-            <a
-              class="ayuda-opcion comunitario"
-              data-bs-toggle="offcanvas"
-              data-bs-target="#panelCertificados"
-              data-titulo="Servicio comunitario"
-              data-texto="Aquí puedes colocar la información sobre el servicio comunitario."
-              href="#panelCertificados"
-              role="button"
-            >
-              <span class="ayuda-icono">♡</span>
-              <strong>Servicio comunitario</strong>
-              <small>Apoya con tu servicio.</small>
-            </a>
-          </div>
-        </section>
-
-        <section class="panel certificados-panel" id="certificados">
-          <div class="titulo-panel">
-            <h2>✧ Certificados para estudiantes</h2>
-          </div>
-          <p>
-            La Casa de Reposo Mis Tatas brinda la posibilidad de realizar
-            prácticas y actividades formativas para estudiantes de medicina, con
-            certificados según las condiciones y coordinación del asilo.
-          </p>
-          <a
-            class="boton boton-azul"
-            data-bs-toggle="offcanvas"
-            href="#panelCertificados"
-            role="button"
-            aria-controls="panelCertificados"
-          >
-            Solicitar información →
-          </a>
-          <div
-            class="offcanvas offcanvas-start"
-            tabindex="-1"
-            id="panelCertificados"
-            aria-labelledby="panelCertificadosLabel"
-          >
-            <div class="offcanvas-header">
-              <h5 class="offcanvas-title" id="panelCertificadosLabel">
-                Solicitud de información
-              </h5>
-              <button
-                type="button"
-                class="btn-close"
-                data-bs-dismiss="offcanvas"
-                aria-label="Cerrar"
-              ></button>
-            </div>
-            <div class="offcanvas-body">
-              <p id="panelCertificadosTexto">
-                Aquí puedes colocar los requisitos, horarios o un formulario de
-                contacto para los estudiantes de medicina.
-              </p>
-            </div>
-          </div>
-          <div class="certificado-deco" aria-hidden="true">▤</div>
-        </section>
-      </section>
-
-      <section class="nosotros" id="nosotros">
-        <div>
-          <span class="etiqueta etiqueta-clara">Nuestra misión</span>
-          <h2>Pequeñas acciones pueden generar grandes cambios.</h2>
-        </div>
-        <p>
-          Conecta Ayuda busca acercar a personas solidarias a la Casa de Reposo
-          Mis Tatas. A través de donaciones, voluntariado y servicio
-          comunitario, todos podemos contribuir al bienestar de los adultos
-          mayores.
+      <section class="calendario" id="calendario">
+        <h2>Calendario de actividades</h2>
+        <p class="calendario-nota">
+          Solo se muestran las actividades aprobadas por la encargada. No se
+          admiten dos en el mismo horario.
         </p>
+        <p class="semana-rango" id="semanaRango"></p>
+        <div class="semana-nav">
+          <button
+            class="flecha"
+            id="semanaAnterior"
+            aria-label="Semana anterior"
+          >
+            ←
+          </button>
+          <div class="semana" id="semana" aria-live="polite"></div>
+          <button
+            class="flecha flecha-azul"
+            id="semanaSiguiente"
+            aria-label="Semana siguiente"
+          >
+            →
+          </button>
+        </div>
       </section>
     </main>
 
     <footer class="pie">
-      <p>
-        Porque juntos podemos brindar una mejor calidad de vida <span>♡</span>
-      </p>
-      <small>Conecta Ayuda · Casa de Reposo Mis Tatas</small>
+      <small>Casa de Reposo "Mis Tatas" · Chincha Alta</small>
     </footer>
 
     <button class="chat-flotante" id="chatFlotante" aria-label="Abrir chatbot">
-      ✦
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="13.5" r="1.2" fill="currentColor"/><circle cx="15" cy="13.5" r="1.2" fill="currentColor"/><path d="M9.5 17h5"/></svg>
+    </button>
+    <button
+      class="whatsapp-flotante"
+      data-whatsapp="general"
+      aria-label="Escribir por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8.2 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg>
     </button>
     <section
       class="chat-ventana"
@@ -296,7 +142,7 @@
       </form>
     </section>
 
-    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/calendario.js"></script>
   </body>
 </html>

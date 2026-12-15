@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Certificaciones para estudiantes de medicina en la Casa de Reposo Mis Tatas."
+    />
+    <title>Certificaciones | Reposo Mis Tatas</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <a class="marca" href="index.html" aria-label="Reposo Mis Tatas, inicio">
+        <img
+          src="img/logo.png"
+          alt="Logotipo de la Casa de Reposo Mis Tatas"
+          class="logo"
+        />
+        <strong>Reposo Mis Tatas</strong>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="navegacion" id="navegacion">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="#" data-whatsapp="voluntario">Inscríbete</a>
+        <a href="index.html#calendario">Calendario</a>
+        <a class="activo" href="certificaciones.html">Certificaciones</a>
+      </nav>
+    </header>
+
+    <main class="certificaciones">
+      <h1>Certificaciones para estudiantes</h1>
+      <p class="certificaciones-texto">
+        La Casa de Reposo Mis Tatas brinda la posibilidad de realizar prácticas
+        y actividades formativas para estudiantes de medicina, con certificados
+        según las condiciones y coordinación del asilo.
+      </p>
+
+      <div
+        id="carruselCertificaciones"
+        class="carousel slide carrusel"
+        data-bs-ride="carousel"
+        data-bs-interval="4000"
+        aria-label="Fotografías de las prácticas de los estudiantes"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Imagen 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="1"
+            aria-label="Imagen 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="2"
+            aria-label="Imagen 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="3"
+            aria-label="Imagen 4"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="4"
+            aria-label="Imagen 5"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="5"
+            aria-label="Imagen 6"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="6"
+            aria-label="Imagen 7"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselCertificaciones"
+            data-bs-slide-to="7"
+            aria-label="Imagen 8"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="img/certificaciones/practicas-01.jpg"
+              class="d-block w-100"
+              alt="Grupo numeroso de estudiantes con uniforme azul posando en el jardín de la casa de reposo, junto al letrero con el logotipo"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-02.jpg"
+              class="d-block w-100"
+              alt="Un estudiante con uniforme lila conversa con un adulto mayor sentado en el jardín, tomados de la mano"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-03.jpg"
+              class="d-block w-100"
+              alt="Estudiantes con uniforme azul oscuro posando junto al logotipo dorado de la Casa de Reposo Mis Tatas"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-04.jpg"
+              class="d-block w-100"
+              alt="Un estudiante con gorro quirúrgico y mascarilla conversa con una adulta mayor que le sonríe"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-05.jpg"
+              class="d-block w-100"
+              alt="Un estudiante juega con un adulto mayor en una mesa, con un juego de mesa de colores"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-06.jpg"
+              class="d-block w-100"
+              alt="Estudiantes con uniforme lila en fila en el jardín de la casa de reposo"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-07.jpg"
+              class="d-block w-100"
+              alt="Una estudiante con uniforme lila toma de las manos a un adulto mayor sentado en el jardín"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img/certificaciones/practicas-08.jpg"
+              class="d-block w-100"
+              alt="Estudiantes con uniforme posando junto al logotipo de la Casa de Reposo Mis Tatas"
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carruselCertificaciones"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carruselCertificaciones"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+
+      <a class="boton boton-azul boton-redondo" href="#" data-whatsapp="certificados"
+        >Solicitar información →</a
+      >
+    </main>
+
+    <footer class="pie">
+      <small>Casa de Reposo "Mis Tatas" · Chincha Alta</small>
+    </footer>
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

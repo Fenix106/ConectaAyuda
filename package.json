@@ -2,9 +2,10 @@
   "name": "conectaayuda",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "build": "node build.js"
   },
   "repository": {
     "type": "git",
@@ -19,6 +20,10 @@
   },
   "homepage": "https://github.com/Fenix106/ConectaAyuda#readme",
   "dependencies": {
+    "@netlify/blobs": "^11.1.13",
     "bootstrap": "^5.3.9"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
